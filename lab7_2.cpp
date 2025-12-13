@@ -16,3 +16,33 @@ Fahsai: Next Monday....that is OK!!! I'm looking forward to watching Star Wars V
 Luke Skywalker: May the Force be with you krub
 Fahsai: 555+ see you Next Monday. Bye Bye \(^ ^)/
 */
+#include <iostream>
+using namespace std;
+int main(){
+    string Name;
+    cout << "Fahsai: Sawadee ka...Can you tell me your name?\n";
+    getline(cin, Name);
+    cout << "?????: ";
+    cout << "Fahsai: Wow!!! " << Name << " is a really cool name.\n";
+    cout << "Fahsai: I think you are an Engineering student. What is your student ID?\n";
+    cout << Name << ": ";
+    int StudentId;
+    cin >> StudentId;
+    cout << "Fahsai: I think you may be GEAR " << (StudentId - 120000000)/10000000 << ". I have a free movie ticket for you.\n";
+    cin.ignore();
+    cout << "Fahsai: Let's go to the cinema together!!!\n";
+    cout << "Fahsai: What movie do you want to watch?\n";
+    string Movie;
+    cout << Name << ": ";
+    getline(cin, Movie);
+    cout << "Fahsai: So....which day are you free to go with me?\n";
+    string FreeTime;
+    cout << Name << ": ";
+    getline(cin, FreeTime);
+    cout << "Fahsai: " << FreeTime << "....that is OK!!! I'm looking forward to watching " <<  Movie << " with you.\n";
+    cout << Name << ": ";
+    cin.ignore();
+    cout << "Fahsai: 555+ see you " << FreeTime << ". Bye Bye \\(^ ^)/";
+    return 0;
+
+}   
